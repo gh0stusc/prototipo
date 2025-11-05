@@ -1,0 +1,10 @@
+langchain
+langchain-classic
+langchain-openai
+openai
+psycopg2-binary
+python-dotenv
+sqlalchemy
+pandas
+streamlit
+langchain-community
